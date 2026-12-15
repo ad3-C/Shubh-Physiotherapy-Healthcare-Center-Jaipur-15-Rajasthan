@@ -1,1 +1,1 @@
-# Shubh-Physiotherapy-Healthcare-Center-Jaipur-15-Rajasthan
+# Shubh-Physiotherapy-Healthcare-Center-Jaipur-15-Rajastha
